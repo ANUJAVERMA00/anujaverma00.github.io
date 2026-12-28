@@ -224,7 +224,7 @@ footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
       <aside class="edu">
         <h3>B.Tech, Computer Science & Engineering (AI)</h3>
         <p class="small">UIET, CSJM University, Kanpur · 2023 – 2027</p>
-        <p class="course"><b style="color:var(--text);font-weight:600">Coursework:</b> Data Structures & Algorithms, OOP, DBMS, Operating Systems, Machine Learning, Artificial Intelligence</p>
+        <p class="course"><b style="color:var(--text);font-weight:600">Coursework:</b> Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Machine Learning, Artificial Intelligence</p>
       </aside>
     </div>
   </section>
@@ -262,7 +262,7 @@ footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
             <h3>Frontend Developer & UI/UX Designer</h3>
             <span class="pill win">Winner · Selected from 1,500+ teams</span>
             <ul>
-              <li>Built a React.js alert system that flags duplicate database entries before submission.</li>
+              <li>Built a React.js alert system that flags duplicate data downloads before they happen.</li>
               <li>Designed dashboards with match-confidence scores and field-level differences, reducing manual checks by 60%.</li>
               <li>Created the full UI/UX in Figma and delivered the solution in 36 hours with a team of six.</li>
             </ul>
@@ -284,6 +284,13 @@ footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
       <div class="sec-head"><h2>Projects</h2><p>A selection of things I’ve built in machine learning, web development and databases.</p></div>
       <div class="grid">
         <article class="card wide">
+          <p class="kind">Deep Learning · NLP</p>
+          <h3>Affective Bias in an NLP Emotion Classifier</h3>
+          <p>Fine-tuned DistilBERT on four emotions (96.8% test accuracy) and measured gender and race bias on 4,200 sentence pairs. Counterfactual data augmentation showed no measurable reduction in gender bias.</p>
+          <div class="tags"><span>PyTorch</span><span>Transformers</span><span>SciPy</span></div>
+          <a class="more" href="https://github.com/ANUJAVERMA00/Deep-Learning-NLP-" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="card wide">
           <p class="kind">Machine Learning · Full-Stack</p>
           <h3>AlgoBot: Quantitative Trading Framework</h3>
           <p>A framework for detecting patterns in real-time financial data and testing strategies against historical markets. I lead the ML side, building Scikit-learn pipelines, alongside a Node.js/Express REST API backed by PostgreSQL for reliable trade storage and backtesting.</p>
@@ -292,9 +299,9 @@ footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
         <article class="card">
           <p class="kind">Machine Learning</p>
           <h3>XAUUSD ML Engine</h3>
-          <p>A machine learning engine that predicts gold (XAU/USD) market movement from historical price data.</p>
-          <div class="tags"><span>Python</span><span>Machine Learning</span></div>
-          <a class="more gh" href="https://github.com/" target="_blank" rel="noopener">View on GitHub</a>
+          <p>A real-time gold (XAU/USD) analysis dashboard that combines technical indicators with Random Forest, Gradient Boosting, a Kalman filter and Q-learning to generate trading signals.</p>
+          <div class="tags"><span>JavaScript</span><span>HTML</span><span>Cloudflare Workers</span></div>
+          <a class="more" href="https://github.com/ANUJAVERMA00/XAUUSD-ML-Engine" target="_blank" rel="noopener">View on GitHub</a>
         </article>
         <article class="card">
           <p class="kind">Full-Stack</p>
@@ -305,16 +312,16 @@ footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
         <article class="card">
           <p class="kind">Databases</p>
           <h3>Query Analysis & Index Tuning</h3>
-          <p>Analysed query execution plans and tuned indexes to speed up slow SQL queries.</p>
-          <div class="tags"><span>SQL</span><span>MySQL</span></div>
-          <a class="more gh" href="https://github.com/" target="_blank" rel="noopener">View on GitHub</a>
+          <p>A dashboard that benchmarks queries on 100,000 rows. Adding a B-Tree index cut the rows examined to about 5,000.</p>
+          <div class="tags"><span>MySQL</span><span>Python</span><span>Flask</span></div>
+          <a class="more" href="https://github.com/ANUJAVERMA00/QUERY-ANALYSIS-AND-INDEX-TUNING-" target="_blank" rel="noopener">View on GitHub</a>
         </article>
         <article class="card">
           <p class="kind">Machine Learning</p>
-          <h3>ML Regression Algorithms</h3>
-          <p>Implemented and compared several regression algorithms, from linear to regularised models, to study their accuracy and behaviour.</p>
-          <div class="tags"><span>Python</span><span>NumPy</span><span>Scikit-learn</span></div>
-          <a class="more gh" href="https://github.com/" target="_blank" rel="noopener">View on GitHub</a>
+          <h3>AAPL Stock Price Regression Study</h3>
+          <p>A two-person study of gradient descent, polynomial and regularised regression. The final multiple linear model reached R² 0.98.</p>
+          <div class="tags"><span>Python</span><span>Regression</span></div>
+          <a class="more" href="https://github.com/ANUJAVERMA00/ML-Regression-Algorithms-Implementation" target="_blank" rel="noopener">View on GitHub</a>
         </article>
       </div>
     </div>
@@ -340,10 +347,10 @@ footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
     <div class="wrap">
       <div class="sec-head"><h2>Skills</h2></div>
       <div class="skills">
-        <div class="skill"><h3>Machine Learning & Data</h3><div class="chips"><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Reinforcement Learning</span><span>Imitation Learning</span><span>Graph Neural Networks</span><span>Time-series forecasting</span></div></div>
+        <div class="skill"><h3>ML & AI</h3><div class="chips"><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Reinforcement Learning</span><span>Imitation Learning</span><span>Graph Neural Networks</span><span>Time-series forecasting</span><span>NLP</span><span>Computer Vision</span><span>PyTorch</span><span>Transformers (basics)</span></div></div>
         <div class="skill"><h3>Web & Backend</h3><div class="chips"><span>React.js</span><span>Django</span><span>Flask</span><span>Node.js</span><span>JavaScript</span><span>HTML & CSS</span><span>Chart.js</span><span>REST APIs</span></div></div>
         <div class="skill"><h3>Databases & Tools</h3><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>Git & GitHub</span><span>Figma</span><span>Linux</span></div></div>
-        <div class="skill"><h3>Languages</h3><div class="chips"><span>Python</span><span>C</span><span>JavaScript</span><span>SQL</span></div></div>
+        <div class="skill"><h3>Languages</h3><div class="chips"><span>Python</span><span>SQL</span></div></div>
       </div>
     </div>
   </section>
